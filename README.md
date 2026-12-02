@@ -32,3 +32,7 @@ On Windows, use `.venv\Scripts\python.exe` for the last two commands. Replace th
 This index lists bookmark start pages. Where the PDF supplies no labels, you can fill those cells from your paper copy. For a locked PDF, run the tool on an unlocked copy you are authorized to use.
 
 The workbook can stand alone as a printout or accompany a [bookmarked PDF packet](https://bulldo.gs/jobs/pdf-packet/#printed-bookmark-index).
+
+## Check a double-sided print packet
+
+A one-page agenda puts the following budget on its reverse. [Compare the continuous and double-sided meeting packets](examples/duplex/README.md), then run the index extractor. Watch the three bookmark positions change from 1, 2 and 4 to 1, 3 and 5.
